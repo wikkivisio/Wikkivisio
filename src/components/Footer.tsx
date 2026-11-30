@@ -22,6 +22,11 @@ export function Footer() {
                 </a>
               </li>
             ))}
+            <li>
+              <a href="/tietosuoja.html" className="text-sm text-paper/75 hover:text-lime">
+                Tietosuoja
+              </a>
+            </li>
           </ul>
         </nav>
         <div>
