@@ -1,4 +1,5 @@
 import { campaignNote } from './content'
+import { Addons } from './components/Addons'
 import { BeforeAfter } from './components/BeforeAfter'
 import { Benefits } from './components/Benefits'
 import { Contact } from './components/Contact'
@@ -30,6 +31,7 @@ export default function App() {
         <Benefits />
         <BeforeAfter />
         <Pricing />
+        <Addons />
         <Faq />
         <Contact />
       </main>

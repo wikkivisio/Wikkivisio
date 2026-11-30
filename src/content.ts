@@ -3,6 +3,7 @@ export const navItems = [
   { href: '#hyodyt', label: 'Hyödyt' },
   { href: '#esimerkki', label: 'Esimerkki' },
   { href: '#hinnat', label: 'Hinnat' },
+  { href: '#lisapalvelut', label: 'Lisäpalvelut' },
   { href: '#kysymykset', label: 'Kysymykset' },
   { href: '#yhteys', label: 'Yhteys' },
 ] as const
@@ -74,7 +75,7 @@ export const benefits = [
 ] as const
 
 export const campaignNote =
-  'Kampanja: kaikki paketit −50 %, kun tilaat viimeistään 31.1.2027. Hinnat sis. ALV:n.'
+  'Kampanja: verkkosivupaketit −50 %, kun tilaat viimeistään 31.1.2027. Hinnat sis. ALV:n. −50 % koskee verkkosivupaketteja (Perus, Perus + yhteydenotto, Laaja). Lisäpalvelut eivät sisälly kampanjaan.'
 
 export const packages = [
   {
@@ -122,6 +123,37 @@ export const packages = [
 
 export const extraHourly = '75 €/h'
 
+export const addons = [
+  {
+    name: 'Google-näkyvyyden optimointi',
+    price: '30 €',
+    priceNote: 'kertamaksu',
+    note: 'Hakusijoituksia ei voi taata, mutta yrityksesi löytyy oikeista hauista ja kartoilta.',
+    points: [
+      'Google-yritysprofiilin luonti tai täydennys',
+      'Kategoriat, aukioloajat, kuvat ja kuvaus',
+      'Sivujen otsikot ja metakuvaukset',
+      'Search Console -rekisteröinti',
+      'Sivukartta',
+      'LocalBusiness-rakenteinen data',
+    ],
+  },
+  {
+    name: 'Ylläpitopaketti',
+    price: '30 €/kk',
+    priceNote: '',
+    note: 'Ei määräaikaa, irtisanottavissa kuun loppuun.',
+    points: [
+      'Enintään 3 pientä teksti- tai kuvamuutosta kuukaudessa',
+      'Aukioloaikojen/hintojen/yhteystietojen päivitys',
+      'Kuukausittainen kävijäraportti',
+      'Toimivuustarkistus ja rikkinäisten linkkien korjaus',
+      'Kuukausittainen varmuuskopio',
+      'Google-yritysprofiilin pienet päivitykset',
+    ],
+  },
+] as const
+
 export const faqs = [
   {
     q: 'Kenelle Wikkivisio on tarkoitettu?',
@@ -153,7 +185,7 @@ export const faqs = [
   },
   {
     q: 'Ovatko sivulla näkyvät hinnat voimassa?',
-    a: 'Kyllä. Hinnat sisältävät arvonlisäveron. Kun tilaat viimeistään 31.1.2027, kaikki paketit ovat −50 %: Perus 295 € (normaalisti 590 €), Perus + yhteydenotto 495 € (normaalisti 990 €) ja Laaja alkaen 950 € (normaalisti alkaen 1 900 €). Sen jälkeen hinnat ovat Perus 590 €, Perus + yhteydenotto 990 € ja Laaja alkaen 1 900 €. Laajan hinta tarkentuu sivun mukaan. Lisätyö on 75 €/h. Kaikki hinnat sis. ALV:n.',
+    a: 'Kyllä. Hinnat sisältävät arvonlisäveron. Kun tilaat viimeistään 31.1.2027, verkkosivupaketit ovat −50 %: Perus 295 € (normaalisti 590 €), Perus + yhteydenotto 495 € (normaalisti 990 €) ja Laaja alkaen 950 € (normaalisti alkaen 1 900 €). Lisäpalvelut eivät sisälly kampanjaan. Sen jälkeen hinnat ovat Perus 590 €, Perus + yhteydenotto 990 € ja Laaja alkaen 1 900 €. Laajan hinta tarkentuu sivun mukaan. Lisätyö on 75 €/h. Kaikki hinnat sis. ALV:n.',
   },
   {
     q: 'Mistä päin palvelette?',
